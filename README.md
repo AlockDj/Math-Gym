@@ -1,5 +1,4 @@
-<div align="center">
-  <img src="assets/app_icon.png" width="120" alt="Math Gym app icon" />
+
 
   <h1>Math Gym</h1>
 
@@ -100,18 +99,6 @@ else sign a malicious update with the same identity.
 If the key files are missing, the build falls back to the debug key so local
 builds still work, but such an APK must not be distributed.
 
-## Updates
-
-The app checks the latest GitHub release through the GitHub REST API. When a
-newer tag is published, the update dialog shows the release notes and offers
-**Download &amp; Install**. The APK is downloaded to the app cache, checked, then
-handed to Android's package installer. Android asks once to allow installs from
-Math Gym (`REQUEST_INSTALL_PACKAGES`); the installer still checks that the new
-APK uses the same signing key as the installed copy.
-
-Publish a release with a tag such as `v1.0.2` and attach the signed APK as a
-release asset. If the release has no trusted APK asset, the update dialog falls
-back to opening the release page.
 
 
 
