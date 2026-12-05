@@ -113,17 +113,6 @@ Publish a release with a tag such as `v1.0.2` and attach the signed APK as a
 release asset. If the release has no trusted APK asset, the update dialog falls
 back to opening the release page.
 
-## Security notes
-
-- No cleartext HTTP traffic is allowed; all network calls use HTTPS.
-- Permissions are `INTERNET` and `REQUEST_INSTALL_PACKAGES` (only for an
-  explicit in-app update install).
-- Updates never install silently. The download URL must belong to this
-  repository's releases, redirects are limited to GitHub hosts, the APK ZIP
-  header is checked, and the SHA-256 digest is verified when GitHub provides
-  one.
-- Practice history is stored locally in `SharedPreferences`.
-
 
 
 ```
