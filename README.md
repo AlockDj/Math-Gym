@@ -1,6 +1,3 @@
-Here is the updated **Math Gym** `README.md` with the new **96-Formula Reference** feature, category breakdown, updated feature table, and a clean **"What's New"** release changelog section ready for GitHub:
-
-```markdown
 # 🧠 Math Gym
 
 <p align="center">
@@ -143,34 +140,6 @@ Math Gym works without an account or backend:
 - **JDK:** `17`
 - **Android SDK Platform:** `36`
 - **Android SDK Build-Tools:** `36.1.0`
-
-### Build Commands
-
-```bash
-git clone [https://github.com/YOUR_USERNAME/math-gym-android.git](https://github.com/YOUR_USERNAME/math-gym-android.git)
-cd math-gym-android
-flutter pub get
-flutter analyze
-flutter test
-flutter build apk --release
-
-```
-
-The release APK is written to:
-
-```text
-build/app/outputs/flutter-apk/app-release.apk
-
-```
-
-### 🔐 Release Signing
-
-Release signing configuration is kept local and git-ignored:
-
-* `android/key.properties`
-* `android/app/math-gym-release.jks`
-
-Back up your release keystore and passwords securely—losing the key blocks future updates to installed copies, and leaking it compromises release identity. If the signing files are absent, the build falls back to the debug key for local testing only and must not be distributed as an official release.
 
 ---
 
