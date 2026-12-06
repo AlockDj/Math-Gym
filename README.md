@@ -74,8 +74,8 @@ English, Hindi, Bengali, Telugu, Marathi, Tamil, Gujarati, Kannada, Malayalam, P
 <p align="center">
   <img src="Home_Screen.jpg" width="200" alt="Home Screen">
   <img src="Formula_Screen.jpg" width="200" alt="Formula Reference Screen">
-  <img src="Pac_screen.png" width="200" alt="Practice Screen">
-  <img src="Result_Screen.png" width="200" alt="Results Screen">
+  <img src="Pac_screen.jpg" width="200" alt="Practice Screen">
+  <img src="Result_Screen.jpg" width="200" alt="Results Screen">
 </p>
 
 ---
