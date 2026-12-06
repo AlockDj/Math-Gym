@@ -72,10 +72,10 @@ English, Hindi, Bengali, Telugu, Marathi, Tamil, Gujarati, Kannada, Malayalam, P
 <!-- Add your screenshots inside a screenshots/ folder -->
 
 <p align="center">
-  <img src="screenshots/home.png" width="200" alt="Home Screen">
-  <img src="screenshots/formulas.png" width="200" alt="Formula Reference Screen">
-  <img src="screenshots/practice.png" width="200" alt="Practice Screen">
-  <img src="screenshots/results.png" width="200" alt="Results Screen">
+  <img src="Home_Screen.jpg" width="200" alt="Home Screen">
+  <img src="Formula_Screen.jpg" width="200" alt="Formula Reference Screen">
+  <img src="Pac_screen.png" width="200" alt="Practice Screen">
+  <img src="Result_Screen.png" width="200" alt="Results Screen">
 </p>
 
 ---
